@@ -567,6 +567,14 @@ video {
   margin-top: 0.5rem;
 }
 
+.mt-1\.5 {
+  margin-top: 0.375rem;
+}
+
+.mt-1 {
+  margin-top: 0.25rem;
+}
+
 .flex {
   display: flex;
 }
@@ -717,6 +725,18 @@ video {
 .hover\:bg-purple-800:hover {
   --tw-bg-opacity: 1;
   background-color: rgb(107 33 168 / var(--tw-bg-opacity, 1));
+}
+
+@media (min-width: 640px) {
+  .sm\:text-black {
+    --tw-text-opacity: 1;
+    color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+  }
+
+  .sm\:text-purple-950 {
+    --tw-text-opacity: 1;
+    color: rgb(59 7 100 / var(--tw-text-opacity, 1));
+  }
 }
 
 @media (prefers-color-scheme: dark) {
